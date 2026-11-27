@@ -1,0 +1,99 @@
+{
+  "title": "THE WORLD IN ONE PAGE",
+  "date_line": "THURSDAY 26 NOVEMBER 2026",
+  "date_iso": "2026-11-26",
+  "leads": [
+    {
+      "kicker": "KUWAIT · IRAN WAR",
+      "headline": "Drone attack in Kuwait kills two Italians; Iran denies role",
+      "summary": "Kuwait and Italy blamed Iranian drones for the hit on an air-defence surveillance site. The dead worked for Rheinmetall Italia; a Kuwaiti and a Pakistani worker were hurt. Iran's embassy in Rome rejected the charge, and Italy says it will lodge a complaint.",
+      "lat": 29.3, "lon": 47.9
+    },
+    {
+      "kicker": "EUROPE · CENTRAL BANKS",
+      "headline": "Spain's Hernández de Cos picked to lead the ECB",
+      "summary": "At a Brussels summit, leaders chose the head of the Bank for International Settlements and former Bank of Spain governor over the Netherlands' Klaas Knot. He is due to succeed Christine Lagarde, who steps down in February; the European Parliament's review is seen as a formality.",
+      "lat": 50.85, "lon": 4.35
+    },
+    {
+      "kicker": "WORLD TRADE · TARIFFS",
+      "headline": "Japan, China and others hit back at US tariff plan",
+      "summary": "Japan filed a formal protest, calling the plan regrettable, and China called the overcapacity charge a pretext; Brazil and India also objected. The USTR proposal covers 14 economies, with 15% on Japan that could rise to 20%, and is open for comment into January.",
+      "lat": 35.68, "lon": 139.69
+    }
+  ],
+  "sections": [
+    {
+      "name": "MIDDLE EAST",
+      "items": [
+        {"kicker": "GAZA", "text": "Israeli strike kills Hamas official Khaled Abu Nada and his wife in Deir al-Balah; nine dead overnight, medics say.", "lat": 31.42, "lon": 34.35},
+        {"kicker": "SAUDI ARABIA", "text": "Houthi projectile hits Aramco's Jazan refinery, killing a Nepalese worker; coalition says it destroyed the launcher in Hodeidah.", "lat": 16.9, "lon": 42.55},
+        {"kicker": "GULF", "text": "Unidentified projectile explodes near a tanker 50 nautical miles west of Dubai; crew safe, says UKMTO.", "lat": 25.25, "lon": 54.35},
+        {"kicker": "IRAQ", "text": "Thousands rally in Erbil against Baghdad's takeover of Kurdish oil fields and border crossings.", "lat": 36.19, "lon": 44.01}
+      ]
+    },
+    {
+      "name": "EUROPE",
+      "items": [
+        {"kicker": "UKRAINE", "text": "Russian ballistic missiles hit a Kyiv shopping centre; seven people injured, two seriously.", "lat": 50.45, "lon": 30.52},
+        {"kicker": "EU", "text": "Summit splits over the 2028-34 budget and a 45-billion-euro loan for Ukraine; leaders aim for a December deal.", "lat": 50.85, "lon": 4.35},
+        {"kicker": "UK", "text": "Net migration fell to 77,000 in the year to June, the lowest since 1997 outside the pandemic, ONS says.", "lat": 51.5, "lon": -0.12},
+        {"kicker": "UK", "text": "Huntingdon train attacker Anthony Williams found guilty of 14 counts of attempted murder.", "lat": 52.2, "lon": 0.12},
+        {"kicker": "FRANCE", "text": "Appeals court orders Gérard Depardieu to stand trial over the alleged 2018 rape of actress Charlotte Arnould; he denies it.", "lat": 48.86, "lon": 2.35},
+        {"kicker": "SERBIA", "text": "Early presidential election set for 27 December after Aleksandar Vucic resigned in September.", "lat": 44.8, "lon": 20.46},
+        {"kicker": "SPAIN", "text": "Diesel tanker Med Emre capsizes off Ibiza; one of its 17 crew dies, no pollution seen so far.", "lat": 38.75, "lon": 1.2},
+        {"kicker": "RUSSIA", "text": "Russian-installed court in Donetsk jails a Colombian man for 20 years for fighting for Ukraine.", "lat": 48.0, "lon": 37.8}
+      ]
+    },
+    {
+      "name": "ASIA-PACIFIC",
+      "items": [
+        {"kicker": "NORTH KOREA", "text": "Kim Jong Un calls for wider deployment of tactical nuclear weapons after touring nuclear sites, state media say.", "lat": 39.03, "lon": 125.75},
+        {"kicker": "SOUTH KOREA", "text": "Bank of Korea raises its base rate to 3.25%, its third rise since July, citing chip-led growth.", "lat": 37.57, "lon": 126.98},
+        {"kicker": "THAILAND", "text": "Blast and fire at Bangchak's Bangkok refinery injure nine; residents nearby told to leave.", "lat": 13.7, "lon": 100.6},
+        {"kicker": "HONG KONG", "text": "Mourners mark one year since the Wang Fuk Court fire in Tai Po that killed 168 people.", "lat": 22.45, "lon": 114.17},
+        {"kicker": "INDONESIA", "text": "Death toll at a flooded illegal gold mine near Bogor rises to 13, with 13 still missing.", "lat": -6.6, "lon": 106.6},
+        {"kicker": "US / ASIA", "text": "Fitch says tighter US chip export rules will slow data-centre investment across Asia-Pacific."}
+      ]
+    },
+    {
+      "name": "AMERICAS",
+      "items": [
+        {"kicker": "USA", "text": "Trump calls the pre-election GDP estimate 'fake' after Q3 growth is revised up to 4.3%, and demands a probe.", "lat": 38.9, "lon": -77.04},
+        {"kicker": "USA", "text": "Storm postpones the 100th Macy's Thanksgiving Day Parade for the first time; it moves to Saturday.", "lat": 40.71, "lon": -74.0},
+        {"kicker": "BRAZIL", "text": "Lula picks Bradesco chairman Luiz Carlos Trabuco as finance minister; the Ibovespa jumps 6%.", "lat": -15.8, "lon": -47.9},
+        {"kicker": "MEXICO", "text": "Sheinbaum calls a new DEA tip line for reporting cartels and corrupt officials 'interference'.", "lat": 19.43, "lon": -99.13}
+      ]
+    },
+    {
+      "name": "AFRICA",
+      "items": [
+        {"kicker": "EGYPT", "text": "Prosecutors detain a driver over the Cairo Ring Road fuel-tanker fire that killed 31.", "lat": 30.04, "lon": 31.24},
+        {"kicker": "KENYA", "text": "High Court halts a US-backed Ebola quarantine unit at Laikipia, ruling the state breached the constitution.", "lat": 0.05, "lon": 37.05},
+        {"kicker": "DR CONGO", "text": "Ebola outbreak passes 12,000 cases, health ministry says; fighting near Bunia disrupts the response.", "lat": 1.56, "lon": 30.25},
+        {"kicker": "DR CONGO", "text": "Kinshasa summons Uganda's envoy over army chief Muhoozi Kainerugaba's posts backing a rebel push on Walikale.", "lat": -4.32, "lon": 15.31},
+        {"kicker": "GUINEA-BISSAU", "text": "Military rulers postpone presidential and legislative elections from December to November 2028.", "lat": 11.86, "lon": -15.6}
+      ]
+    }
+  ],
+  "sport": [
+    {"kicker": "NFL", "text": "Bears 39-35 Lions: Caleb Williams hits Rome Odunze for the winning touchdown with three seconds left."},
+    {"kicker": "NFL", "text": "Eagles 39-38 Cowboys: Philadelphia erase a 21-point deficit; Jake Elliott kicks a 59-yard winner."},
+    {"kicker": "DAVIS CUP", "text": "Britain beat Germany 2-1 in the Bologna quarter-finals, sealed by Patten and Skupski in the doubles."},
+    {"kicker": "DAVIS CUP", "text": "Spain sweep Austria 2-0 and meet Britain in Saturday's semi-final."},
+    {"kicker": "TENNIS", "text": "Jannik Sinner withdraws from the 2027 Australian Open after knee surgery."},
+    {"kicker": "FOOTBALL", "text": "Europa League: Crystal Palace beat 10-man Real Sociedad 2-1, Thomas Frank's first win in charge."}
+  ],
+  "numbers": [
+    ["77,000", "UK net migration, year to June"],
+    ["3.25%", "Bank of Korea base rate"],
+    ["4.3%", "revised US Q3 growth"],
+    ["12,000+", "Ebola cases in DR Congo"],
+    ["168", "Tai Po fire dead remembered"],
+    ["31", "killed in Cairo tanker fire"]
+  ],
+  "footer": [
+    "Every story is an event of, or was first reported on, Thursday 26 November 2026 (local time). Headlines and summaries are written for this page. US markets were closed for Thanksgiving.",
+    "Sources: AP, Reuters, Bloomberg, Al Jazeera, CNN, CNBC, Euronews, France 24, Japan Times, Hong Kong Free Press, Arab News, Times of Israel, Meduza, ITV, Sky Sports, ONS, Bank of Korea."
+  ]
+}
